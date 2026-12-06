@@ -103,3 +103,7 @@ Akademik eğitimine Trabzon Üniversitesi Of Teknoloji Fakültesi'nde devam eden
   <b>GDG Trabzon Topluluğu tarafından ❤️ ile geliştirilmiştir.</b><br>
   <a href="https://gdg.community.dev/gdg-trabzon/">Topluluk Sayfamız</a> • <a href="https://twitter.com/gdgtrabzon">Twitter</a>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
